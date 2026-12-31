@@ -1,0 +1,1042 @@
+# Copyright (C) 2026 Alberto González – AGQ
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: \n"
+"Project-Id-Version: BatchTempo – Production & Shipping Scheduler for WooCommerce 1.1.2\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Domain: batchtempo\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: batchtempo.php:3
+msgid "BatchTempo – Production & Shipping Scheduler for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: batchtempo.php:4
+msgid "Recurring production batches for your store. Shoppers see the next planned date, and every order line keeps its batch and dates."
+msgstr ""
+
+#. Author of the plugin
+#: batchtempo.php:10
+msgid "Alberto González – AGQ"
+msgstr ""
+
+#. Author URI of the plugin
+#: batchtempo.php:11
+msgid "https://albgonzalez.com/"
+msgstr ""
+
+#: src/Admin/AdminController.php:43
+#: src/Admin/OrderScreen.php:134
+#: src/Admin/Pages.php:392
+#: src/Admin/ProductField.php:29
+msgid "Production batches"
+msgstr ""
+
+#: src/Admin/AdminController.php:65
+#: src/Admin/Pages.php:82
+msgid "Configure calendar"
+msgstr ""
+
+#: src/Admin/AdminController.php:140
+msgid "Calendar saved. Existing orders keep their dates."
+msgstr ""
+
+#: src/Admin/AdminController.php:153
+msgid "Settings saved, but a text has no {date}, so the store shows the default text instead."
+msgstr ""
+
+#: src/Admin/AdminController.php:155
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/AdminController.php:163
+msgid "Unknown status."
+msgstr ""
+
+#. translators: %s: batch status.
+#: src/Admin/AdminController.php:168
+#, php-format
+msgid "Batch status: %s."
+msgstr ""
+
+#: src/Admin/AdminController.php:180
+#: src/RestController.php:302
+msgid "The order line does not exist."
+msgstr ""
+
+#: src/Admin/AdminController.php:183
+msgid "Nothing changed. Tick the confirmation box to change the date."
+msgstr ""
+
+#. translators: 1: product name, 2: batch reference.
+#: src/Admin/AdminController.php:190
+#, php-format
+msgid "\"%1$s\" is now in batch %2$s."
+msgstr ""
+
+#: src/Admin/AdminController.php:199
+msgid "The customer was not notified."
+msgstr ""
+
+#: src/Admin/AdminController.php:215
+msgid "Decision saved."
+msgstr ""
+
+#: src/Admin/AdminController.php:215
+msgid "This line no longer needs a decision."
+msgstr ""
+
+#: src/Admin/AdminController.php:261
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: src/Admin/BatchListTable.php:70
+#: src/Admin/OrderScreen.php:57
+msgid "Batch"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:71
+#: src/Admin/BatchListTable.php:141
+#: src/Admin/Pages.php:314
+msgid "Status"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:72
+#: src/Admin/Pages.php:464
+#: src/Admin/Pages.php:637
+msgid "Cutoff"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:73
+#: src/Admin/Pages.php:117
+#: src/Admin/Pages.php:340
+#: src/Admin/Pages.php:465
+#: src/Admin/Pages.php:637
+msgid "Production"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:74
+#: src/Admin/Pages.php:341
+#: src/Admin/Pages.php:466
+#: src/Admin/Pages.php:637
+msgid "Dispatch"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:75
+#: src/Admin/Pages.php:469
+#: src/Admin/Pages.php:637
+#: src/Frontend/DateText.php:48
+msgid "Planned delivery"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:76
+#: src/Admin/Pages.php:166
+#: src/Admin/Pages.php:471
+msgid "Orders"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:77
+#: src/Admin/Pages.php:472
+#: src/Admin/Pages.php:559
+msgid "Units"
+msgstr ""
+
+#. translators: %s: number of order lines.
+#: src/Admin/BatchListTable.php:101
+#, php-format
+msgid "%s line to review"
+msgid_plural "%s lines to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/BatchListTable.php:141
+msgid "All statuses"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:146
+msgid "Dispatch from"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:147
+msgctxt "end of a date range"
+msgid "to"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:148
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/BatchListTable.php:154
+msgid "No batches match. A batch is created when its first order arrives."
+msgstr ""
+
+#: src/Admin/Labels.php:24
+msgctxt "batch status"
+msgid "Planned"
+msgstr ""
+
+#: src/Admin/Labels.php:25
+msgctxt "batch status"
+msgid "Open"
+msgstr ""
+
+#: src/Admin/Labels.php:26
+msgctxt "batch status"
+msgid "Closed"
+msgstr ""
+
+#: src/Admin/Labels.php:27
+msgctxt "batch status"
+msgid "In production"
+msgstr ""
+
+#: src/Admin/Labels.php:28
+msgctxt "batch status"
+msgid "Ready"
+msgstr ""
+
+#: src/Admin/Labels.php:29
+msgctxt "batch status"
+msgid "Dispatched"
+msgstr ""
+
+#: src/Admin/Labels.php:30
+msgctxt "batch status"
+msgid "Cancelled"
+msgstr ""
+
+#: src/Admin/Labels.php:42
+msgid "Open batch"
+msgstr ""
+
+#: src/Admin/Labels.php:42
+msgid "New orders can join this batch until its cutoff."
+msgstr ""
+
+#: src/Admin/Labels.php:43
+msgid "Close batch"
+msgstr ""
+
+#: src/Admin/Labels.php:43
+msgid "New orders will go to the next batch. Orders already here keep their dates."
+msgstr ""
+
+#: src/Admin/Labels.php:44
+msgid "Mark as in production"
+msgstr ""
+
+#: src/Admin/Labels.php:44
+msgid "From now on, cancellations and refunds will not reduce the units on their own. Each one will wait for your decision."
+msgstr ""
+
+#: src/Admin/Labels.php:45
+msgid "Mark as ready"
+msgstr ""
+
+#: src/Admin/Labels.php:45
+msgid "The batch is finished and waiting for dispatch. Order statuses do not change."
+msgstr ""
+
+#: src/Admin/Labels.php:46
+msgid "Mark as dispatched"
+msgstr ""
+
+#: src/Admin/Labels.php:46
+msgid "This is the last step and cannot be undone. Order statuses do not change."
+msgstr ""
+
+#: src/Admin/Labels.php:47
+msgid "Cancel batch"
+msgstr ""
+
+#: src/Admin/Labels.php:47
+msgid "This cannot be undone. Orders are not cancelled: move each one to another batch. Customers are not notified."
+msgstr ""
+
+#: src/Admin/Labels.php:58
+msgctxt "order line status in a batch"
+msgid "Confirmed"
+msgstr ""
+
+#: src/Admin/Labels.php:59
+msgctxt "order line status in a batch"
+msgid "Awaiting payment"
+msgstr ""
+
+#: src/Admin/Labels.php:60
+msgctxt "order line status in a batch"
+msgid "Released"
+msgstr ""
+
+#: src/Admin/Labels.php:71
+msgid "Cancelled or refunded after production started."
+msgstr ""
+
+#: src/Admin/Labels.php:72
+msgid "Quantity changed after production started."
+msgstr ""
+
+#: src/Admin/Labels.php:73
+msgid "Paid or added after production started."
+msgstr ""
+
+#: src/Admin/Labels.php:74
+msgid "The batch was cancelled. Move this line to another one."
+msgstr ""
+
+#: src/Admin/Labels.php:86
+msgid "Line assigned at checkout"
+msgstr ""
+
+#: src/Admin/Labels.php:87
+msgid "Line assigned by hand"
+msgstr ""
+
+#: src/Admin/Labels.php:88
+msgid "Line moved here"
+msgstr ""
+
+#: src/Admin/Labels.php:89
+msgid "Line moved to another batch"
+msgstr ""
+
+#: src/Admin/Labels.php:90
+msgid "Units updated from the order"
+msgstr ""
+
+#: src/Admin/Labels.php:91
+msgid "Change needs a decision"
+msgstr ""
+
+#: src/Admin/Labels.php:92
+msgid "Change accepted"
+msgstr ""
+
+#: src/Admin/Labels.php:93
+msgid "Units kept as they were"
+msgstr ""
+
+#: src/Admin/Labels.php:94
+msgid "Missing record restored"
+msgstr ""
+
+#: src/Admin/Labels.php:95
+msgid "Batch status changed"
+msgstr ""
+
+#: src/Admin/OrderScreen.php:93
+msgid "Filter by batch"
+msgstr ""
+
+#: src/Admin/OrderScreen.php:93
+#: src/Admin/Pages.php:64
+msgid "All batches"
+msgstr ""
+
+#: src/Admin/OrderScreen.php:146
+msgid "Save the order to assign its lines to batches."
+msgstr ""
+
+#: src/Admin/OrderScreen.php:166
+msgid "No line of this order has a batch."
+msgstr ""
+
+#: src/Admin/OrderScreen.php:169
+#: src/Admin/Pages.php:545
+msgid "Change dates"
+msgstr ""
+
+#: src/Admin/Pages.php:38
+msgid "Every batch. Right on time."
+msgstr ""
+
+#: src/Admin/Pages.php:39
+msgid "You set the pace once. Each order goes to its batch, shoppers see the planned date before they pay, and you know how many units to make."
+msgstr ""
+
+#: src/Admin/Pages.php:41
+msgid "Go to batches"
+msgstr ""
+
+#: src/Admin/Pages.php:79
+msgid "The calendar is off"
+msgstr ""
+
+#: src/Admin/Pages.php:79
+msgid "Set up your first calendar"
+msgstr ""
+
+#: src/Admin/Pages.php:80
+msgid "Choose when each batch closes, is produced and is dispatched. New orders are then assigned to a batch, and shoppers see the date."
+msgstr ""
+
+#: src/Admin/Pages.php:90
+msgid "A calendar for each product"
+msgstr ""
+
+#: src/Admin/Pages.php:90
+msgid "Bread every week, special orders once a month. Each product or category follows its own pace."
+msgstr ""
+
+#: src/Admin/Pages.php:91
+msgid "A limit for each batch"
+msgstr ""
+
+#: src/Admin/Pages.php:91
+msgid "Set how many units or orders you can make. When a batch is full, new orders go to the next one."
+msgstr ""
+
+#: src/Admin/Pages.php:92
+msgid "Holidays without surprises"
+msgstr ""
+
+#: src/Admin/Pages.php:92
+msgid "Mark the days you close. The dates shoppers see already take them into account."
+msgstr ""
+
+#: src/Admin/Pages.php:95
+msgid "Is one calendar no longer enough?"
+msgstr ""
+
+#: src/Admin/Pages.php:101
+msgid "Compare Free and Pro"
+msgstr ""
+
+#: src/Admin/Pages.php:102
+msgid "Pro is a separate paid add-on. What you use now stays free."
+msgstr ""
+
+#: src/Admin/Pages.php:107
+msgid "Discover BatchTempo Pro"
+msgstr ""
+
+#: src/Admin/Pages.php:107
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Admin/Pages.php:114
+msgid "Calendars"
+msgstr ""
+
+#: src/Admin/Pages.php:114
+msgid "One for the whole store, every week or every two weeks"
+msgstr ""
+
+#: src/Admin/Pages.php:114
+msgid "Several, per product, variation or category, and monthly cycles"
+msgstr ""
+
+#: src/Admin/Pages.php:115
+msgid "Holidays and closures"
+msgstr ""
+
+#: src/Admin/Pages.php:115
+msgid "Cancel a batch by hand"
+msgstr ""
+
+#: src/Admin/Pages.php:115
+msgid "Plan special dates and closed days in advance"
+msgstr ""
+
+#: src/Admin/Pages.php:116
+msgid "Capacity"
+msgstr ""
+
+#: src/Admin/Pages.php:116
+msgid "No limit on orders or units"
+msgstr ""
+
+#: src/Admin/Pages.php:116
+msgid "Set a maximum per batch. When it is full, orders go to the next one"
+msgstr ""
+
+#: src/Admin/Pages.php:117
+msgid "Units per product in each batch"
+msgstr ""
+
+#: src/Admin/Pages.php:117
+msgid "Manufacturing panel, printable sheet and CSV export"
+msgstr ""
+
+#: src/Admin/Pages.php:118
+msgid "Date changes"
+msgstr ""
+
+#: src/Admin/Pages.php:118
+msgid "One order line at a time, with history"
+msgstr ""
+
+#: src/Admin/Pages.php:118
+msgid "Many orders at once, with a notice to customers"
+msgstr ""
+
+#: src/Admin/Pages.php:120
+msgid "When one calendar is not enough"
+msgstr ""
+
+#: src/Admin/Pages.php:121
+msgid "BatchTempo Pro is a separate add-on with a paid annual license. The free plugin has no limits on products, orders or batches, and it does not need Pro."
+msgstr ""
+
+#: src/Admin/Pages.php:122
+msgid "Free and Pro"
+msgstr ""
+
+#: src/Admin/Pages.php:122
+msgid "Free, what you have now"
+msgstr ""
+
+#: src/Admin/Pages.php:122
+msgid "Pro adds"
+msgstr ""
+
+#. translators: %s: batch reference.
+#: src/Admin/Pages.php:141
+#, php-format
+msgid "Batch %s"
+msgstr ""
+
+#: src/Admin/Pages.php:143
+#: src/Application/BatchTransitionService.php:47
+#: src/RestController.php:314
+msgid "The batch does not exist."
+msgstr ""
+
+#: src/Admin/Pages.php:165
+msgid "Products"
+msgstr ""
+
+#: src/Admin/Pages.php:167
+msgid "History"
+msgstr ""
+
+#. translators: %s: number of order lines.
+#: src/Admin/Pages.php:172
+#, php-format
+msgid "%s to review"
+msgstr ""
+
+#: src/Admin/Pages.php:206
+msgid "The order does not exist, or you cannot edit it."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Admin/Pages.php:210
+#, php-format
+msgid "Dates of order #%s"
+msgstr ""
+
+#: src/Admin/Pages.php:211
+msgid "Back to the order"
+msgstr ""
+
+#: src/Admin/Pages.php:236
+msgid "This line has no batch. Nothing changes until you confirm."
+msgstr ""
+
+#. translators: %s: date.
+#: src/Admin/Pages.php:240
+#, php-format
+msgid "Date first promised: %s"
+msgstr ""
+
+#: src/Admin/Pages.php:246
+msgid "The batch was dispatched, so this line can no longer be moved."
+msgstr ""
+
+#: src/Admin/Pages.php:250
+msgid "There is no other batch available."
+msgstr ""
+
+#: src/Admin/Pages.php:255
+msgid "New date"
+msgstr ""
+
+#: src/Admin/Pages.php:264
+msgid "The date in the order, the customer account and future emails will change."
+msgstr ""
+
+#: src/Admin/Pages.php:266
+msgid "The customer is not notified, so tell them yourself."
+msgstr ""
+
+#: src/Admin/Pages.php:269
+msgid "These units are already being produced in the current batch."
+msgstr ""
+
+#: src/Admin/Pages.php:271
+msgid "I have checked the new date"
+msgstr ""
+
+#: src/Admin/Pages.php:280
+msgid "Change date"
+msgstr ""
+
+#: src/Admin/Pages.php:280
+msgid "Assign to batch"
+msgstr ""
+
+#: src/Admin/Pages.php:284
+msgid "No line of this order can use batches. They may be virtual or excluded, or the calendar may be off."
+msgstr ""
+
+#. translators: 1: calendar timezone, 2: store timezone.
+#: src/Admin/Pages.php:309
+#, php-format
+msgid "This calendar still uses the %1$s timezone, but the store now uses %2$s. Save it to update the cutoffs."
+msgstr ""
+
+#: src/Admin/Pages.php:314
+msgid "Assign new orders to batches"
+msgstr ""
+
+#: src/Admin/Pages.php:317
+msgid "Repeats"
+msgstr ""
+
+#: src/Admin/Pages.php:322
+msgid "Every week"
+msgstr ""
+
+#: src/Admin/Pages.php:323
+msgid "Every two weeks"
+msgstr ""
+
+#: src/Admin/Pages.php:335
+msgid "Cutoff day"
+msgstr ""
+
+#. translators: %s: timezone.
+#: src/Admin/Pages.php:337
+#, php-format
+msgid "Store timezone: %s. An order placed exactly at this time goes to the next batch."
+msgstr ""
+
+#: src/Admin/Pages.php:338
+msgid "Cutoff time"
+msgstr ""
+
+#: src/Admin/Pages.php:339
+msgid "First cutoff date"
+msgstr ""
+
+#: src/Admin/Pages.php:339
+msgid "A real cutoff day. Batches repeat from here, so it decides which weeks are used when you work every two weeks."
+msgstr ""
+
+#: src/Admin/Pages.php:340
+msgid "Days after the cutoff."
+msgstr ""
+
+#: src/Admin/Pages.php:341
+msgid "Days after production."
+msgstr ""
+
+#: src/Admin/Pages.php:342
+msgid "Planned delivery (optional)"
+msgstr ""
+
+#: src/Admin/Pages.php:342
+msgid "Days after dispatch. Leave it empty if you do not control delivery: shoppers then see the dispatch date."
+msgstr ""
+
+#: src/Admin/Pages.php:343
+msgid "Minimum lead time"
+msgstr ""
+
+#: src/Admin/Pages.php:343
+msgid "Minimum days between the order and its dispatch. With 14, an order goes to the first batch dispatched at least two weeks later. Use 0 for the next batch."
+msgstr ""
+
+#: src/Admin/Pages.php:346
+msgid "Changes apply to new orders. Existing orders keep their dates."
+msgstr ""
+
+#: src/Admin/Pages.php:348
+msgid "Save calendar"
+msgstr ""
+
+#: src/Admin/Pages.php:350
+msgid "This calendar applies to the whole store."
+msgstr ""
+
+#: src/Admin/Pages.php:350
+msgid "Calendars per product are part of Pro"
+msgstr ""
+
+#: src/Admin/Pages.php:354
+msgid "Next four batches"
+msgstr ""
+
+#: src/Admin/Pages.php:356
+msgid "Correct the marked fields to see the dates."
+msgstr ""
+
+#: src/Admin/Pages.php:360
+msgid "Example with the values shown. Save the calendar to use it."
+msgstr ""
+
+#: src/Admin/Pages.php:374
+msgid "Product page"
+msgstr ""
+
+#: src/Admin/Pages.php:374
+msgid "Show the next date above the add to cart button"
+msgstr ""
+
+#: src/Admin/Pages.php:374
+msgid "You can also place it yourself with the \"Next batch date\" block or the [batchtempo_next_date] shortcode. The cart and checkout always show the date."
+msgstr ""
+
+#: src/Admin/Pages.php:375
+msgid "Delivery text"
+msgstr ""
+
+#: src/Admin/Pages.php:375
+msgid "Used when the calendar has a planned delivery. It must include {date}. Leave it empty for the default text."
+msgstr ""
+
+#: src/Admin/Pages.php:376
+msgid "Dispatch text"
+msgstr ""
+
+#: src/Admin/Pages.php:376
+msgid "Used when the calendar has no planned delivery. It must include {date}."
+msgstr ""
+
+#: src/Admin/Pages.php:377
+msgid "Keep history for"
+msgstr ""
+
+#: src/Admin/Pages.php:377
+msgid "Days, from 30 to 3650. Use 0 to keep it forever. Dates stored in orders are never deleted."
+msgstr ""
+
+#: src/Admin/Pages.php:378
+msgid "When deleting the plugin"
+msgstr ""
+
+#: src/Admin/Pages.php:378
+msgid "Also delete calendars, batches and history"
+msgstr ""
+
+#: src/Admin/Pages.php:378
+msgid "This cannot be undone. Orders and their stored dates stay in WooCommerce."
+msgstr ""
+
+#: src/Admin/Pages.php:380
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/Pages.php:398
+msgid "Start"
+msgstr ""
+
+#: src/Admin/Pages.php:399
+msgid "Batches"
+msgstr ""
+
+#: src/Admin/Pages.php:402
+msgid "Calendar"
+msgstr ""
+
+#: src/Admin/Pages.php:403
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Pages.php:431
+msgid "Next batch"
+msgstr ""
+
+#: src/Admin/Pages.php:433
+msgid "There is no batch available. Shoppers cannot buy products that use batches. Check the calendar and the cancelled batches."
+msgstr ""
+
+#: src/Admin/Pages.php:448
+msgid "View batch"
+msgstr ""
+
+#: src/Admin/Pages.php:450
+msgid "No orders yet. The batch is created with the first one."
+msgstr ""
+
+#. translators: %s: action, such as "Close batch".
+#: src/Admin/Pages.php:501
+#, php-format
+msgid "Confirm: %s"
+msgstr ""
+
+#. translators: %d: product ID.
+#: src/Admin/Pages.php:520
+#, php-format
+msgid "Deleted product #%d"
+msgstr ""
+
+#: src/Admin/Pages.php:526
+msgid "SKU"
+msgstr ""
+
+#: src/Admin/Pages.php:526
+#: src/Admin/Pages.php:559
+#: assets/js/block-editor.js:16
+msgid "Product"
+msgstr ""
+
+#: src/Admin/Pages.php:526
+msgid "Confirmed units"
+msgstr ""
+
+#: src/Admin/Pages.php:526
+msgid "Units awaiting payment"
+msgstr ""
+
+#: src/Admin/Pages.php:528
+msgid "This batch has no units."
+msgstr ""
+
+#. translators: %d: order ID.
+#: src/Admin/Pages.php:551
+#, php-format
+msgid "Deleted order #%d"
+msgstr ""
+
+#: src/Admin/Pages.php:559
+#: src/Admin/Pages.php:594
+msgid "Order"
+msgstr ""
+
+#: src/Admin/Pages.php:559
+msgid "Order status"
+msgstr ""
+
+#: src/Admin/Pages.php:559
+msgid "In this batch"
+msgstr ""
+
+#: src/Admin/Pages.php:559
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/Pages.php:559
+msgid "This batch has no orders."
+msgstr ""
+
+#. translators: %d: user ID.
+#: src/Admin/Pages.php:591
+#, php-format
+msgid "Deleted user #%d"
+msgstr ""
+
+#: src/Admin/Pages.php:591
+msgid "Automatic"
+msgstr ""
+
+#: src/Admin/Pages.php:594
+msgid "Date"
+msgstr ""
+
+#: src/Admin/Pages.php:594
+msgid "Change"
+msgstr ""
+
+#: src/Admin/Pages.php:594
+msgid "By"
+msgstr ""
+
+#: src/Admin/Pages.php:594
+msgid "There are no changes yet."
+msgstr ""
+
+#: src/Admin/Pages.php:613
+msgid "Update units"
+msgstr ""
+
+#: src/Admin/Pages.php:615
+msgid "Leave as is"
+msgstr ""
+
+#: src/Admin/Pages.php:637
+msgid "These values give no batch in the next two years."
+msgstr ""
+
+#. translators: %s: timezone.
+#: src/Admin/Pages.php:639
+#, php-format
+msgid "Timezone: %s"
+msgstr ""
+
+#: src/Admin/Pages.php:693
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/Privacy.php:24
+msgid "BatchTempo stores the production batch and planned dates of each order line, linked to the order number. It keeps an audit log with the ID of the staff member who made each change. It does not store customer names, addresses or payment details, and it does not send data to other services."
+msgstr ""
+
+#: src/Admin/ProductField.php:30
+msgid "Do not assign this product to a batch"
+msgstr ""
+
+#: src/Application/BatchAssignmentService.php:290
+msgid "This line does not belong to the order."
+msgstr ""
+
+#: src/Application/BatchAssignmentService.php:295
+#: src/Application/BatchAssignmentService.php:308
+msgid "That batch is no longer available. Choose another date."
+msgstr ""
+
+#: src/Application/BatchAssignmentService.php:300
+msgid "This line was already dispatched and cannot be moved."
+msgstr ""
+
+#: src/Application/BatchTransitionService.php:53
+msgid "The batch cannot change to that status."
+msgstr ""
+
+#: src/Application/BatchTransitionService.php:56
+msgid "The cutoff has passed, so the batch cannot be reopened."
+msgstr ""
+
+#: src/Application/BatchTransitionService.php:59
+msgid "Someone else has just changed this batch. Reload the page."
+msgstr ""
+
+#: src/Application/CalendarService.php:49
+msgid "The calendar was not saved. Check the marked fields."
+msgstr ""
+
+#: src/Application/CalendarService.php:60
+msgid "Save the general calendar first."
+msgstr ""
+
+#: src/Application/CalendarService.php:91
+msgid "Enter a valid date."
+msgstr ""
+
+#: src/Application/CalendarService.php:92
+msgid "The first cutoff date must fall on the cutoff day you chose."
+msgstr ""
+
+#: src/Application/CalendarService.php:93
+msgid "Choose every week or every two weeks."
+msgstr ""
+
+#: src/Application/CalendarService.php:94
+msgid "Choose a day of the week."
+msgstr ""
+
+#: src/Application/CalendarService.php:95
+msgid "Enter a time between 00:00 and 23:59."
+msgstr ""
+
+#: src/Application/CalendarService.php:96
+msgid "Enter a whole number of days from 0 to 365."
+msgstr ""
+
+#: src/Application/CalendarService.php:97
+msgid "The store timezone is not valid. Check it in Settings > General."
+msgstr ""
+
+#: src/Application/CalendarService.php:98
+msgid "Enter a whole number of days from 0 to 90."
+msgstr ""
+
+#: src/Frontend/CheckoutIntegration.php:115
+msgid "Last planned delivery"
+msgstr ""
+
+#: src/Frontend/CheckoutIntegration.php:115
+msgid "Last planned dispatch"
+msgstr ""
+
+#: src/Frontend/CheckoutIntegration.php:146
+msgid "Label of the last planned date."
+msgstr ""
+
+#: src/Frontend/CheckoutIntegration.php:151
+msgid "Last planned date in the cart."
+msgstr ""
+
+#: src/Frontend/CheckoutIntegration.php:281
+msgid "A planned date has just changed. Check the dates of your order and confirm it again."
+msgstr ""
+
+#. translators: 1: product name, 2: "Planned delivery" or "Planned dispatch", 3: date.
+#: src/Frontend/CheckoutIntegration.php:303
+#, php-format
+msgid "The date for \"%1$s\" has changed. %2$s: %3$s. Place the order again to accept it."
+msgstr ""
+
+#. translators: %s: product name.
+#: src/Frontend/CheckoutIntegration.php:325
+#, php-format
+msgid "No batch is available for \"%s\" right now. Remove it from the cart to continue."
+msgstr ""
+
+#. translators: PHP date format for a planned date, for example "Friday, January 8, 2027".
+#: src/Frontend/DateText.php:29
+msgctxt "planned date format"
+msgid "l, F j, Y"
+msgstr ""
+
+#: src/Frontend/DateText.php:48
+msgid "Planned dispatch"
+msgstr ""
+
+#: src/Frontend/DateText.php:73
+msgid "Next planned delivery: {date}"
+msgstr ""
+
+#: src/Frontend/DateText.php:75
+msgid "Next planned dispatch: {date}"
+msgstr ""
+
+#: src/Frontend/ProductDates.php:112
+msgid "No batch is available for this product right now."
+msgstr ""
+
+#: src/Plugin.php:72
+msgid "BatchTempo keeps separate batches for each store. Activate it on each site instead of the whole network."
+msgstr ""
+
+#. translators: %s: minimum WooCommerce version.
+#: src/Plugin.php:91
+#, php-format
+msgid "BatchTempo needs WooCommerce %s or later to schedule batches. Your batch data is safe."
+msgstr ""
+
+#: src/RestController.php:194
+msgid "The product does not exist."
+msgstr ""
+
+#: assets/js/block-editor.js:18
+msgid "Product ID"
+msgstr ""
+
+#: assets/js/block-editor.js:19
+msgid "Leave it empty to use the product of the current page."
+msgstr ""
+
+#: assets/js/block-editor.js:32
+msgid "The next planned date appears here in the store."
+msgstr ""
+
+#: assets/block/block.json
+msgctxt "block title"
+msgid "Next batch date"
+msgstr ""
+
+#: assets/block/block.json
+msgctxt "block description"
+msgid "Shows the next planned dispatch or delivery date of a product."
+msgstr ""

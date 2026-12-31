@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "batchtempo/next-date",
+	"title": "Next batch date",
+	"category": "woocommerce",
+	"icon": "calendar-alt",
+	"description": "Shows the next planned dispatch or delivery date of a product.",
+	"textdomain": "batchtempo",
+	"attributes": { "productId": { "type": "integer", "default": 0 } },
+	"usesContext": [ "postId" ],
+	"supports": { "html": false, "color": true, "spacing": { "margin": true, "padding": true }, "typography": { "fontSize": true } },
+	"editorScript": "batchtempo-block-editor"
+}

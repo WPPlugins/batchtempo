@@ -1,0 +1,5 @@
+Third-party notices
+
+This plugin contains no third-party code, fonts, icons or images. It uses scripts that WordPress and WooCommerce already provide, without bundling them.
+
+JavaScript and CSS files are the original sources. There is no build step for them.
